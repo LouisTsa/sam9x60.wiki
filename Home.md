@@ -1,3 +1,4 @@
+How to Build Linux Kernel Sam9x60 , 2023/09/
 mkdir test
 sudo apt update
 
