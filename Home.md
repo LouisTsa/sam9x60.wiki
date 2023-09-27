@@ -1,6 +1,6 @@
 How to Build Linux Kernel Sam9x60 
 >  2023/09/26
-> mkdir test
+> p {color:blue;}mkdir test
 > sudo apt update
 
 > sudo apt install build-essential ccache ecj fastjar file g++ gawk \
