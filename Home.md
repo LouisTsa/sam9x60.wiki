@@ -1,7 +1,7 @@
 How to Build Linux Kernel Sam9x60 
 >  2023/09/26
 > mkdir test
-> <font color=#0099ff size=12 face="黑体">sudo apt update 
+> <font color=#0099ff size=12 face="黑体">sudo apt update  </font>
 
 > sudo apt install build-essential ccache ecj fastjar file g++ gawk \
 gettext git java-propose-classpath libelf-dev libncurses5-dev \
