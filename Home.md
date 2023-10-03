@@ -25,7 +25,7 @@ swig time xsltproc zlib1g-dev
 >cd buildroot-at91\
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
 >make\
-> vnshare \
+> vmshare \
 >sudo vmhgfs-fuse .host:/ /mnt/hgfs -o nonempty\
 
 
