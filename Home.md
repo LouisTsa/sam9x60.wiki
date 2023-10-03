@@ -22,9 +22,10 @@ vmshare
 >git clone https://github.com/linux4sam/buildroot-at91 -b 2022.02-at91
 >git clone https://github.com/linux4sam/buildrootexternal-microchip.git -b 2022.02-at91
 >
+>cd buildroot-at91
+>BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig
+>make
+/////
 >sudo vmhgfs-fuse .host:/ /mnt/hgfs -o nonempty
 
-
-> $ ARCH=arm make at91_dt_defconfig\
-> $ ARCH=arm make
 
