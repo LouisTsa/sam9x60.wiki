@@ -25,8 +25,7 @@ vmshare
 >cd buildroot-at91
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig
 >make
-/////
->///// vnshare 加這行
+> vnshare 
 >sudo vmhgfs-fuse .host:/ /mnt/hgfs -o nonempty
 
 
