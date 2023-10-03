@@ -16,6 +16,15 @@ swig time xsltproc zlib1g-dev
 > $ git clone https://github.com/linux4microchip/linux.git -b linux4microchip+sam9x60-curiosity-2022.07\
 > $ cd linux\
 > Modify arch/arm/boot/dts/at91-sam9x60_curiosity.dts\
+
+\\\\\\\\\\\\\\\\\\\\
+vmshare
+>git clone https://github.com/linux4sam/buildroot-at91 -b 2022.02-at91
+>git clone https://github.com/linux4sam/buildrootexternal-microchip.git -b 2022.02-at91
+>
+>sudo vmhgfs-fuse .host:/ /mnt/hgfs -o nonempty
+
+
 > $ ARCH=arm make at91_dt_defconfig\
 > $ ARCH=arm make
 
