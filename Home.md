@@ -45,7 +45,7 @@ swig time xsltproc zlib1g-dev
 >4吋\
 >setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4#wilc${at91_overlays_config};'\
 >5吋\
->setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4#wilc${at91_overlays_config};'\
+>setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5#wilc${at91_overlays_config};'\
 
 >saveenv\
 
