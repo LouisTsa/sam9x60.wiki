@@ -26,6 +26,10 @@ swig time xsltproc zlib1g-dev
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
 >make\
 > vmshare \
->sudo vmhgfs-fuse .host:/ /mnt/hgfs -o nonempty\
+>sudo apt update\
+>sudo apt install open-vm-tools open-vm-tools-desktop\
+>sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty\
+>\
+
 
 
