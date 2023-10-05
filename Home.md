@@ -30,6 +30,27 @@ swig time xsltproc zlib1g-dev
 >sudo apt install open-vm-tools open-vm-tools-desktop\
 >sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty\
 >\
+>關鍵問題是, 這片是 4.3吋 , 預設BSP沒這設定, 所以要在 buildroot 下的dt-overlay 加入 附件專門給這塊4.3吋的設定\
+
+
+>路徑: \buildroot-at91\output\build\dt-overlay-mchp-linux4microchip-2023.04\sam9x60_curiosity\
+
+>然後執行一次 sudo make dt-overlay-mchp-rebuild , 之後再包image \
+
+ 
+
+>燒完SD 之後, 開機進u-boot \
+
+>開機後 UBOOT下 輸入\
+>4吋\
+>setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4#wilc${at91_overlays_config};'\
+>5吋\
+>setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4#wilc${at91_overlays_config};'\
+
+>saveenv\
+
+>boot\
+
 
 
 
