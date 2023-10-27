@@ -13,15 +13,25 @@ swig time xsltproc zlib1g-dev
 >3. Step 3\
 > sudo apt-get install bison flex\
 >4. Step 4\
-> $ git clone https://github.com/linux4microchip/linux.git -b linux4microchip+sam9x60-curiosity-2022.07\
-> $ cd linux\
-> Modify arch/arm/boot/dts/at91-sam9x60_curiosity.dts
->git clone https://github.com/linux4sam/buildroot-at91 -b 2022.02-at91\
->git clone https://github.com/linux4sam/buildrootexternal-microchip.git -b 2022.02-at91\
->
->cd buildroot-at91\
->BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
->make\
+>$ git clone https://github.com/linux4sam/buildroot-at91.git 
+>$ git clone https://github.com/linux4sam/buildroot-external-microchip.git 
+
+>cd buildroot-at91/\
+>sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04
+>sudo git checkout linux4sam-2022.10 -b buildroot-at91-linux4sam-2022.10
+
+>cd buildroot-external-microchip/
+
+>sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04
+>sudo git checkout linux4microchip-2022.10 -b buildroot-external-microchip-linux4microchip-2022.10
+
+>$ cd buildroot-at91\
+>or\
+>$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60ek_graphics_defconfig\
+>or\
+>$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
+
+>$ sudo make -j16\
 
 **建立 lunux and window 電腦通用**
 > vmshare \
