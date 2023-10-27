@@ -1,4 +1,4 @@
-How to Build Linux Kernel Sam9x60 
+**How to Build Linux Kernel Sam9x60 **
 >  2023/09/26
 >1. Step 1\
 > mkdir test\
@@ -16,16 +16,14 @@ swig time xsltproc zlib1g-dev
 > $ git clone https://github.com/linux4microchip/linux.git -b linux4microchip+sam9x60-curiosity-2022.07\
 > $ cd linux\
 > Modify arch/arm/boot/dts/at91-sam9x60_curiosity.dts
-
->
->vmshare\
 >git clone https://github.com/linux4sam/buildroot-at91 -b 2022.02-at91\
 >git clone https://github.com/linux4sam/buildrootexternal-microchip.git -b 2022.02-at91\
 >
 >cd buildroot-at91\
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
 >make\
->建立 lunux and window 電腦通用\
+
+**>建立 lunux and window 電腦通用\**
 > vmshare \
 >sudo apt update\
 >sudo apt install open-vm-tools open-vm-tools-desktop\
