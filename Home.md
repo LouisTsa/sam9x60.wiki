@@ -29,30 +29,16 @@ swig time xsltproc zlib1g-dev
 >sudo apt install open-vm-tools open-vm-tools-desktop\
 >sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty\
 >目前每次使用vmplayer 都要下一次sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty 就會看到檔案 \ 
->建立 lunux and window 電腦通用\
 
 
->關鍵問題是, 這片是 4.3吋 , 預設BSP沒這設定, 所以要在 buildroot 下的dt-overlay 加入 附件專門給這塊4.3吋的設定\
-
-
->路徑: \buildroot-at91\output\build\dt-overlay-mchp-linux4microchip-2023.04\sam9x60_curiosity\
-
->然後執行一次 sudo make dt-overlay-mchp-rebuild , 之後再包image \
-
- 
-
->燒完SD 之後, 開機進u-boot \
-
->開機後 UBOOT下 輸入\
+**一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**
+>開機後  馬上按ESE進入 U-Boot CMD mode\
 >4吋\
->setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4#wilc${at91_overlays_config};'\
->5吋\
->setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5#wilc${at91_overlays_config};'\
+ # setenv bootcmd_boot 'fatload mmc 0:1  0x21000000 ${board_name}.itb; bootm 0x21000000#kernel_dtb#pda4#wilc${at91_overlays_config};' 
+ # saveenv
+ # boot
 
->saveenv\
-
->boot\
->EGT Eclipse\
+**EGT Eclipse**
 >echo $PKG_CONFIG_PATH\
 >export PKG_CONFIG_PATH=~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig/\
 >~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig libegt --cflags --libs\
