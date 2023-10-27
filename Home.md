@@ -34,9 +34,9 @@ swig time xsltproc zlib1g-dev
 **一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**
 >開機後  馬上按ESE進入 U-Boot CMD mode\
 >4吋\
-> # setenv bootcmd_boot 'fatload mmc 0:1  0x21000000 ${board_name}.itb; bootm 0x21000000#kernel_dtb#pda4#wilc${at91_overlays_config};' \
-> # saveenv\
-> # boot \
+> setenv bootcmd_boot 'fatload mmc 0:1  0x21000000 ${board_name}.itb; bootm 0x21000000#kernel_dtb#pda4#wilc${at91_overlays_config};'\
+> saveenv\
+> boot \
 
 **EGT Eclipse**
 >echo $PKG_CONFIG_PATH\
