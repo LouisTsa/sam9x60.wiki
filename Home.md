@@ -1,37 +1,52 @@
 **How to Build Linux Kernel Sam9x60 **
->  2023/09/26
->1. Step 1\
+
+**1. Step 1**
+
 > mkdir test\
 > sudo apt update\ 
->2. Step 2\
+
+**2. Step 2 下載相關complier工具**
+
 > sudo apt install build-essential ccache ecj fastjar file g++ gawk \
 gettext git java-propose-classpath libelf-dev libncurses5-dev \
 libncursesw5-dev libssl-dev python python2.7-dev python3 unzip wget \
 python3-distutils python3-setuptools python3-dev rsync subversion \
 swig time xsltproc zlib1g-dev 
 > 
->3. Step 3\
-> sudo apt-get install bison flex\
->4. Step 4\
->$ git clone https://github.com/linux4sam/buildroot-at91.git 
+**3. Step 3下載bison 工具**
+
+> sudo apt-get install bison flex
+
+**4. Step 4**
+>$ git clone https://github.com/linux4sam/buildroot-at91.git\ 
 >$ git clone https://github.com/linux4sam/buildroot-external-microchip.git 
 
->cd buildroot-at91/\
->sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04
+**5. Step 5 檢查版本**
+
+>cd buildroot-at91\
+>sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04\
 >sudo git checkout linux4sam-2022.10 -b buildroot-at91-linux4sam-2022.10
 
->cd buildroot-external-microchip/
+**6. Step 6 檢查版本** 
 
->sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04
+>cd buildroot-external-microchip\
+>sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04\
 >sudo git checkout linux4microchip-2022.10 -b buildroot-external-microchip-linux4microchip-2022.10
 
->$ cd buildroot-at91\
+**7. Step 7 buildroot 下編譯** 
+
+>$ cd buildroot-at91
+
+**8. Step8 選擇板子 主要載入Device Tree**
+
 >or\
 >$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60ek_graphics_defconfig\
 >or\
->$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
+>$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig
 
->$ sudo make -j16\
+**9. Step9 開始編譯 時間3-4小時 因為邊下載邊編譯**
+
+>$ sudo make -j16
 
 **建立 lunux and window 電腦通用**
 > vmshare \
