@@ -25,11 +25,15 @@ swig time xsltproc zlib1g-dev
 >cd buildroot-at91\
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
 >make\
+>建立 lunux and window 電腦通用\
 > vmshare \
 >sudo apt update\
 >sudo apt install open-vm-tools open-vm-tools-desktop\
 >sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty\
->\
+>目前每次使用vmplayer 都要下一次sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty 就會看到檔案 \ 
+>建立 lunux and window 電腦通用\
+
+
 >關鍵問題是, 這片是 4.3吋 , 預設BSP沒這設定, 所以要在 buildroot 下的dt-overlay 加入 附件專門給這塊4.3吋的設定\
 
 
