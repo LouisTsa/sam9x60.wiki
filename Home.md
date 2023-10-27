@@ -57,5 +57,8 @@ swig time xsltproc zlib1g-dev
 >chmod u+x egt_basic_2\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/111ab6a9-232f-4f7f-955a-1072ea4114fa)
+**成功畫面**
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/edfa8603-a43d-438b-a029-f0c7bd89becf)
+
 
 
