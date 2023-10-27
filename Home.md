@@ -47,5 +47,15 @@ swig time xsltproc zlib1g-dev
 **EGT Build 好 需要傳送到板子**
 >方法1:SSH 建議WIFI連接室內\
 >手機很容易斷線\
+>\
+>方法2:利用UART傳到板子上\
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/1ef37b3f-6ea1-48f5-8c31-03c1dfa628aa)
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/1ef37b3f-6ea1-48f5-8c31-03c1dfa628aa)
+**然後在下面指令 就可以**
+>chmod u+x egt_basic_2\
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/111ab6a9-232f-4f7f-955a-1072ea4114fa)
 
 
