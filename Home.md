@@ -23,7 +23,7 @@ swig time xsltproc zlib1g-dev
 >BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig\
 >make\
 
-**>建立 lunux and window 電腦通用\**
+**建立 lunux and window 電腦通用**
 > vmshare \
 >sudo apt update\
 >sudo apt install open-vm-tools open-vm-tools-desktop\
