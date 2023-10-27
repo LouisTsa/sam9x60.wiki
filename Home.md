@@ -42,5 +42,6 @@ swig time xsltproc zlib1g-dev
 >echo $PKG_CONFIG_PATH\
 >export PKG_CONFIG_PATH=~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig/\
 >~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig libegt --cflags --libs\
+>使用EGT 2023版本可以\
 
 
