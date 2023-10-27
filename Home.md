@@ -1,4 +1,6 @@
-**How to Build Linux Kernel Sam9x60 **
+<font color=#008000 **How to Build Linux Kernel Sam9x60 ** /font>
+
+<span style="color:red">这是一个红色文本。</span>
 
 **1. Step 1**
 
