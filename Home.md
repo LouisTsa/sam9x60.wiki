@@ -44,8 +44,9 @@ swig time xsltproc zlib1g-dev
 >~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig libegt --cflags --libs\
 >使用EGT 2023版本可以\
 >\
+
 **EGT Eclipse 範例碼驗證是否可以編譯**
->\
+
 >#include <egt/ui>
 >int main(int argc, char** argv)\
 >{\
@@ -56,14 +57,16 @@ swig time xsltproc zlib1g-dev
 >    window.show();\
 >    return app.run();\
 >}\
+
 **EGT Eclipse 注意設定**
->\
+
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c257187d-e7bd-4dc2-a01e-92c9cc755188)
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/a217304b-f7bf-4d54-95c4-225fc80446cd)
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/dc9ce4b2-8995-4ab5-a7ac-bd674e9845c1)
 
 
 **EGT Build 好 需要傳送到板子**
+
 >方法1:SSH 建議WIFI連接室內\
 >手機很容易斷線\
 >\
