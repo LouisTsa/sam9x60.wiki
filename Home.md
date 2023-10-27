@@ -44,4 +44,8 @@ swig time xsltproc zlib1g-dev
 >~/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib/pkgconfig libegt --cflags --libs\
 >使用EGT 2023版本可以\
 
+**EGT Build 好 需要傳送到板子**
+>方法1:SSH 建議WIFI連接室內\
+>手機很容易斷線\
+
 
