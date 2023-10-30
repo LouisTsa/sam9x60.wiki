@@ -19,9 +19,11 @@ swig time xsltproc zlib1g-dev
 
 > sudo apt-get install bison flex
 
-**4. Step 4**
->$ git clone https://github.com/linux4sam/buildroot-at91.git\ 
->$ git clone https://github.com/linux4sam/buildroot-external-microchip.git 
+**4. Step 4 下載檔案 Buildroot and Microcihp Device Tree**
+
+$ git clone https://github.com/linux4sam/buildroot-at91.git
+
+$ git clone https://github.com/linux4sam/buildroot-external-microchip.git 
 
 **5. Step 5 檢查版本**
 
