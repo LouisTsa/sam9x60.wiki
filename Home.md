@@ -37,12 +37,12 @@
 
 **How to Build Linux Kernel Sam9x60 **
 
-**1. Step 1**
+**1. Step 1 '$'不要複製**
 
 > mkdir test\
 > sudo apt update\ 
 
-**2. Step 2 下載相關complier工具**
+**2. Step 2 下載相關complier工具'$'不要複製**
 
 > sudo apt install build-essential ccache ecj fastjar file g++ gawk \
 gettext git java-propose-classpath libelf-dev libncurses5-dev \
@@ -50,33 +50,33 @@ libncursesw5-dev libssl-dev python python2.7-dev python3 unzip wget \
 python3-distutils python3-setuptools python3-dev rsync subversion \
 swig time xsltproc zlib1g-dev 
 > 
-**3. Step 3下載bison 工具**
+**3. Step 3下載bison 工具 '$'不要複製**
 
 > sudo apt-get install bison flex
 
-**4. Step 4 下載檔案 Buildroot and Microcihp Device Tree**
+**4. Step 4 下載檔案 Buildroot and Microcihp Device Tree '$'不要複製**
 
 git clone https://github.com/linux4sam/buildroot-at91.git
 
 git clone https://github.com/linux4sam/buildroot-external-microchip.git 
 
-**5. Step 5 檢查版本**
+**5. Step 5 檢查版本 '$'不要複製**
 
 >cd buildroot-at91\
 >sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04\
 >sudo git checkout linux4sam-2022.10 -b buildroot-at91-linux4sam-2022.10
 
-**6. Step 6 檢查版本** 
+**6. Step 6 檢查版本 '$'不要複製** 
 
 >cd buildroot-external-microchip\
 >sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04\
 >sudo git checkout linux4microchip-2022.10 -b buildroot-external-microchip-linux4microchip-2022.10
 
-**7. Step 7 buildroot 下編譯** 
+**7. Step 7 buildroot 下編譯 '$'不要複製** 
 
 >$ cd buildroot-at91
 
-**8. Step8 選擇板子 主要載入Device Tree**
+**8. Step8 選擇板子 主要載入Device Tree '$'不要複製**
 
 >or\
 >$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60ek_graphics_defconfig\
