@@ -88,6 +88,21 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 >$ sudo make -j16
 
 **建立 lunux and window 電腦通用**
+
+**Step1 設定**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/28acd3db-66ff-4865-bcfe-061ace529a08)
+
+**Step2 設定**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/8e22a406-d658-4f3c-a49b-244435b4320d)
+
+**Step3 設定**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/57680473-1b41-4eab-8de5-b4084b84849d)
+
+
+
 > vmshare \
 >sudo apt update\
 >sudo apt install open-vm-tools open-vm-tools-desktop\
