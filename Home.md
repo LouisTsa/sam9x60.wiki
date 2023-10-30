@@ -1,19 +1,35 @@
 
 **在Window,7 10下都可以安裝一個虛擬機編譯Linux環境**
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/4e2d2f7d-a288-4fc6-a8ec-9679ae6cc64c)
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c1e21bdf-6a0e-4c3b-9fc2-2975a55c1498)
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c8d527d2-da74-4a77-99b7-08bf76ae1ab2)
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/7c8efd48-c691-4082-b38a-f5f00e8c81c3)
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/281d9a2a-b2ed-4d94-9aef-f03796e3ea64)
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e70923cc-97a4-4208-88a9-16afb4bca6ef)
-
-
 
 下載並安裝 [VMWARE Workstation Player](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html).
 
 下載 [Ubuntu 1804LTS 64位元桌面版本](https://www.ubuntu-tw.org/modules/tinyd0//)
 
 安裝 Ubuntu, 空間建議開到 60G
+
+**Step1 開啟這個VMWARE**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/4e2d2f7d-a288-4fc6-a8ec-9679ae6cc64c)
+
+**Step2 新建一個虛擬的Linux環境**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c1e21bdf-6a0e-4c3b-9fc2-2975a55c1498)
+
+**Step3 選擇Linux的安裝檔**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c8d527d2-da74-4a77-99b7-08bf76ae1ab2)
+
+**Step4 建議使用linux 比較不容易忘記密碼(可改)**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/7c8efd48-c691-4082-b38a-f5f00e8c81c3)
+
+**Step5 建議加入版本linux，linux很吃版本，不同版本會有不一樣錯誤**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/281d9a2a-b2ed-4d94-9aef-f03796e3ea64)
+
+**Step6 可以開60G or 200G 建議一個虛擬機開一個案子EX:SAM9X60 or A5D27 在開另外一個60G 不然改壞了，就要再開一個60G**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e70923cc-97a4-4208-88a9-16afb4bca6ef)
 
 開機進 ubuntu系統後，進入終端機，先安裝必要的 套件
 
