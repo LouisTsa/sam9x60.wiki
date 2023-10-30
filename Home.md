@@ -27,7 +27,9 @@
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/281d9a2a-b2ed-4d94-9aef-f03796e3ea64)
 
-**Step6 可以開60G or 200G 建議一個虛擬機開一個案子EX:SAM9X60 or A5D27 在開另外一個60G 不然改壞了，就要再開一個60G**
+**Step6 可以開60G 建議一個虛擬機開一個案子**
+
+**EX:SAM9X60 or A5D27 分成兩個60G, 不然改壞了，就要再開一個60G，不建議合併在一個EX:120G**
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e70923cc-97a4-4208-88a9-16afb4bca6ef)
 
