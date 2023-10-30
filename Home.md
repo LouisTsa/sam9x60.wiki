@@ -83,7 +83,7 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 >or\
 >$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig
 
-**9. Step9 開始編譯 時間3-4小時 因為邊下載邊編譯**
+**9. Step9 開始編譯 時間3-4小時 因為邊下載邊編譯 '$'不要複製**
 
 >$ sudo make -j16
 
