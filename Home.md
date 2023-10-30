@@ -1,9 +1,5 @@
 
 **在Window,7 10下都可以安裝一個虛擬機編譯Linux環境**
-h1 {
-    color: #ffc;
-    background-color: #009;
-}
 
 下載並安裝 [VMWARE Workstation Player](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html).
 
