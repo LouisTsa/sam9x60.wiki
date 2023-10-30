@@ -87,6 +87,44 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 >$ sudo make -j16
 
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c2d8f9e4-36fe-469a-95f9-09d1e1c7a299)
+
+**Step 10 成功**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/908c6cbd-aa11-4c42-b37d-62bcb4e1070a)
+
+**把檔案燒錄到SD CARD**
+
+https://etcher.balena.io/
+
+**Step 1 linux 檔案Copy到window 下 開啟下面exe**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/9b980050-8d08-42a1-ab5a-9b0aed5c2ee2)
+
+**Step 2 載入sd card**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/93f6220a-6f02-46b6-a2f8-b575bf1f4921)
+
+**Step 3 載入成功**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/8f45e44d-cb6d-4c82-ac74-f8024311f4f1)
+
+**SD放入板子**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/183579aa-c92e-40dc-8de5-9d2b723ef892)
+
+**Step 1 載入成功**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/58ac7ae6-460d-45bc-8ee1-82e61d276ddf)
+
+**Step 2 Reset Button**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/fe524ad8-248c-4f2b-80c7-b63068092dc2)
+
+**Step 3 成功畫面**
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/43934a5e-2f20-47d8-bfb4-fbebe96e4b8b)
+
 **建立 lunux and window 電腦通用**
 
 **Step1 設定**
