@@ -1,5 +1,9 @@
 
 **在Window,7 10下都可以安裝一個虛擬機編譯Linux環境**
+h1 {
+    color: #ffc;
+    background-color: #009;
+}
 
 下載並安裝 [VMWARE Workstation Player](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html).
 
@@ -33,7 +37,7 @@
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e70923cc-97a4-4208-88a9-16afb4bca6ef)
 
-開機進 ubuntu系統後，進入終端機，先安裝必要的 套件
+**開機進 ubuntu系統後，進入終端機，先安裝必要的 套件**
 
 **How to Build Linux Kernel Sam9x60 **
 
