@@ -147,8 +147,20 @@ https://etcher.balena.io/
 >sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty\
 >目前每次使用vmplayer 都要下一次sudo mount -t fuse.vmhgfs-fuse .host:/ /mnt/hgfs  -o nonempty 就會看到檔案 \ 
 
+**加入Device Tree PDA4**
+>手動修改Device Tree\
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/8c87ee7b-7311-402d-99ce-520a5894b3de)
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/54e64223-cae0-4d09-abe3-57b045599d1c)
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/512f1140-835a-46f8-be27-f9f91036b072)
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
+
+
+
+>開機後  馬上按ESE進入 U-Boot CMD mode\
 **一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/84afdfd1-023e-4152-a4d1-5d478503ded5)
+
 >開機後  馬上按ESE進入 U-Boot CMD mode\
 >4吋\
 >Command 1 不要複製到\
