@@ -165,15 +165,22 @@ https://etcher.balena.io/
 
 > 回到這邊 cd buildroot-at91 \
 
-> sudo make -j16 \
+> sudo make -j16\
 
+**加入Device Tree PDA4 結束**
+
+**設定 MPU 使用 WIFI 跟面板 相關 環境設定**
 
 >開機後  馬上按ESE進入 U-Boot CMD mode\
-**一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**
+
+>**一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**\
+
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/84afdfd1-023e-4152-a4d1-5d478503ded5)
 
 >開機後  馬上按ESE進入 U-Boot CMD mode\
+
 >4吋\
+
 >Command 1 不要複製到\
 
 > setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'
