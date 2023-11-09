@@ -153,11 +153,11 @@ https://etcher.balena.io/
 >4吋\
 >Command 1 不要複製到\
 
-> setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'\
+> setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'
 
 >Command 2 不要複製到\ \
 
-> saveenv\
+> saveenv
 
 >Command 3 不要複製到\  \
 
