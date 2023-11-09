@@ -163,6 +163,11 @@ https://etcher.balena.io/
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
+>執行sudo make dt overlay mchp rebuild 路徑參考\
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/fe4dd49d-bb3a-4ffc-a47c-bcb221796f9c)
+
+
 > 回到這邊 cd buildroot-at91 \
 
 > sudo make -j16\
@@ -175,7 +180,7 @@ https://etcher.balena.io/
 
 >**一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**\
 
-![image](https://github.com/LouisTsa/sam9x60/assets/30428133/84afdfd1-023e-4152-a4d1-5d478503ded5)
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/0024747f-d5d6-471c-a95c-298c942f7e28)
 
 >開機後  馬上按ESE進入 U-Boot CMD mode\
 
@@ -192,6 +197,11 @@ https://etcher.balena.io/
 >Command 3 不要複製到\  \
 
 > boot 
+
+>檢查是否成功\
+
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/1191a00b-b9ea-45b6-b5c8-6e6261d766b2)
+
 
 **EGT Eclipse**
 >echo $PKG_CONFIG_PATH\
