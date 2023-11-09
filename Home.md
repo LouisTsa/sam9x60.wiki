@@ -150,11 +150,22 @@ https://etcher.balena.io/
 **加入Device Tree PDA4**
 >手動修改Device Tree\
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/8c87ee7b-7311-402d-99ce-520a5894b3de)
+
+>加入sam9x60_curiosity.its\
+
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/54e64223-cae0-4d09-abe3-57b045599d1c)
+
+>加入sam9x60_curiosity_pda4.dtso\
+
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/512f1140-835a-46f8-be27-f9f91036b072)
+
+>執行sudo make dt overlay mchp rebuild 確認是否有 dtbo檔\
+
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
+> 回到這邊 cd buildroot-at91 \
 
+> sudo make -j16 \
 
 
 >開機後  馬上按ESE進入 U-Boot CMD mode\
