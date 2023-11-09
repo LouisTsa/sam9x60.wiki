@@ -151,7 +151,8 @@ https://etcher.balena.io/
 **一開始U-BOOT 沒有設定環境 面板不會亮，需要手動加入指令**
 >開機後  馬上按ESE進入 U-Boot CMD mode\
 >4吋\
->Command 1 不要複製到 \ \
+>Command 1 不要複製到\
+
 > setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'\
 
 >Command 2 不要複製到\ \
