@@ -153,7 +153,7 @@ https://etcher.balena.io/
 >4吋\
 > setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'\
 > saveenv\
-> boot \
+> boot 
 
 **EGT Eclipse**
 >echo $PKG_CONFIG_PATH\
