@@ -64,13 +64,13 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 >cd buildroot-at91\
 >sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04\
->sudo git checkout linux4sam-2022.10 -b buildroot-at91-linux4sam-2022.10
+
 
 **6. Step 6 檢查版本 '$'不要複製** 
 
 >cd buildroot-external-microchip\
 >sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04\
->sudo git checkout linux4microchip-2022.10 -b buildroot-external-microchip-linux4microchip-2022.10
+
 
 **7. Step 7 buildroot 下編譯 '$'不要複製** 
 
@@ -78,14 +78,11 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 **8. Step8 選擇板子 主要載入Device Tree '$'不要複製**
 
->or\
->$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60ek_graphics_defconfig\
->or\
 >$ sudo BR2_EXTERNAL=../buildroot-external-microchip make sam9x60_curiosity_graphics_defconfig
 
 **9. Step9 開始編譯 時間3-4小時 因為邊下載邊編譯 '$'不要複製**
 
->$ sudo make -j16
+>$ sudo make -j16 or  sudo make
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c2d8f9e4-36fe-469a-95f9-09d1e1c7a299)
 
