@@ -63,13 +63,14 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 **5. Step 5 檢查版本 '$'不要複製**
 
 >cd buildroot-at91\
->sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04\
+>sudo git checkout linux4microchip-2023.04 -b buildroot-linux4microchip-2023.04
 
 
 **6. Step 6 檢查版本 '$'不要複製** 
 
->cd buildroot-external-microchip\
->sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04\
+>cd buildroot-external-microchip
+
+>sudo git checkout linux4microchip-2023.04 -b buildroot-external-microchip-linux4microchip-2023.04
 
 
 **7. Step 7 buildroot 下編譯 '$'不要複製** 
@@ -185,7 +186,7 @@ https://etcher.balena.io/
 
 >Command 1 不要複製到\
 
-> setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda5${at91_overlays_config};'
+> setenv bootcmd_boot 'fatload mmc 0:1 ${loadaddr} ${board_name}.itb; bootm ${loadaddr}#kernel_dtb#pda4${at91_overlays_config};'
 
 >Command 2 不要複製到\ \
 
