@@ -259,29 +259,34 @@ https://etcher.balena.io/
 
 
 *** 新增EGT Library**
-> unzip include \
 
->執行\
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/756cbe11-cf57-4dde-a0bd-302a23e602a4)
 
->cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/target/usr/lib\
+>執行
 
->執行\
+> unzip include 
 
-> cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib  \\\\\
+>執行
+
+>cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/target/usr/lib
+
+>執行
+
+> cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib  
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/9a35ea73-dd4a-4c51-b430-4bed6a63fae4)
 
->執行\
+>執行
 
->cp -r ./include/egt /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/include    \\\\\\
+>cp -r ./include/egt /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/include    
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/69c40ff7-d3b5-4772-927c-0edeb7b74429)
 
->確認 兩邊檔案\
+>確認 兩邊檔案
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/57f8914c-69fa-463f-a56e-503e80a56c26)
 
->新增library and .h 成功畫面\
+>新增library and .h 成功畫面
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/1370aa07-9bbe-4d13-834f-f1a98a225ad7)
 
