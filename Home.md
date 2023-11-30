@@ -168,7 +168,7 @@ https://etcher.balena.io/
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
->執行sudo make dt overlay mchp rebuild 路徑參考\
+>執行sudo make dt-overlay-mchp-rebuild 路徑參考    \\\\\\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/fe4dd49d-bb3a-4ffc-a47c-bcb221796f9c)
 
