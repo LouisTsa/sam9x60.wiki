@@ -38,8 +38,9 @@
 **How to Build Linux Kernel Sam9x60 **
 
 **1. Step 1 '$'不要複製**
+>建立資料夾ex:Home 下面\
 
-> mkdir test\
+> mkdir sam9x60\
 > sudo apt update\ 
 
 **2. Step 2 下載相關complier工具'$'不要複製**
