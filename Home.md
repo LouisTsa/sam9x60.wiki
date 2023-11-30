@@ -86,7 +86,9 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 **9. Step9 開始編譯 時間3-4小時 因為邊下載邊編譯 '$'不要複製**
 
->$ sudo make -j16 or  sudo make
+>$  sudo make
+
+***備註sudo make -j16 ***
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/c2d8f9e4-36fe-469a-95f9-09d1e1c7a299)
 
