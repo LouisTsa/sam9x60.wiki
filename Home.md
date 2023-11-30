@@ -178,12 +178,14 @@ https://etcher.balena.io/
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/fe4dd49d-bb3a-4ffc-a47c-bcb221796f9c)
 
-
+>最後在Build code 就可以有PDA4 的檔案
 > cd buildroot-at91 
 
 > sudo make 
 
 **加入Device Tree PDA4 結束**
+
+**測試是否PDA4成功**
 
 **設定 MPU 使用 WIFI 跟面板 相關 環境設定**
 
