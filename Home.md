@@ -67,6 +67,7 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 
 **6. Step 6 檢查版本 '$'不要複製** 
+>cd ..
 
 >cd buildroot-external-microchip
 
