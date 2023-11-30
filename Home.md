@@ -261,14 +261,19 @@ https://etcher.balena.io/
 *** 新增EGT Library**
 > unzip include \
 
+>執行\
+
 >cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/target/usr/lib\
 
-> cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib\
+>執行\
+
+> cp libegt.so.7.0.0 /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/lib  \\\\\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/9a35ea73-dd4a-4c51-b430-4bed6a63fae4)
 
+>執行\
 
->cp -r ./include/egt /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/include \
+>cp -r ./include/egt /home/linux/sam9x/buildroot-at91/output/host/arm-buildroot-linux-gnueabi/sysroot/usr/include    \\\\\\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/69c40ff7-d3b5-4772-927c-0edeb7b74429)
 
