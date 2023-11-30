@@ -76,6 +76,8 @@ git clone https://github.com/linux4sam/buildroot-external-microchip.git
 
 **7. Step 7 buildroot 下編譯 '$'不要複製** 
 
+>cd ..
+
 >$ cd buildroot-at91
 
 **8. Step8 選擇板子 主要載入Device Tree '$'不要複製**
