@@ -163,22 +163,23 @@ https://etcher.balena.io/
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/512f1140-835a-46f8-be27-f9f91036b072)
 
->cd\
+>cd ..\
 
->/home/linux/sam9x/buildroot-at91\
+>在/home/linux/sam9x/buildroot-at91\
 
 >執行sudo make dt-overlay-mchp-rebuild 確認是否有 dtbo檔\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
+>cd buildroot-at91\
 >執行sudo make dt-overlay-mchp-rebuild 路徑參考    \\\\\\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/fe4dd49d-bb3a-4ffc-a47c-bcb221796f9c)
 
 
-> 回到這邊 cd buildroot-at91 \
+> cd buildroot-at91 \
 
-> sudo make -j16\
+> sudo make \
 
 **加入Device Tree PDA4 結束**
 
