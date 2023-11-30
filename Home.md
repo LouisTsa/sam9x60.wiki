@@ -160,7 +160,11 @@ https://etcher.balena.io/
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/512f1140-835a-46f8-be27-f9f91036b072)
 
->執行sudo make dt overlay mchp rebuild 確認是否有 dtbo檔\
+>cd\
+
+>/home/linux/sam9x/buildroot-at91\
+
+>執行sudo make dt-overlay-mchp-rebuild 確認是否有 dtbo檔\
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/e0072fcd-c6e9-4745-8437-db927d98e6a0)
 
