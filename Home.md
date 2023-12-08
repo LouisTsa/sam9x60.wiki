@@ -293,5 +293,7 @@ https://etcher.balena.io/
 >新增library and .h 成功畫面
 
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/1370aa07-9bbe-4d13-834f-f1a98a225ad7)
+//
 
-
+cp libegt.so.7.0.0 libegt.so.7
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/7dc2b7d2-65e9-469b-858e-8f505e7b8fcb)
