@@ -297,3 +297,6 @@ https://etcher.balena.io/
 
 cp libegt.so.7.0.0 libegt.so.7
 ![image](https://github.com/LouisTsa/sam9x60/assets/30428133/7dc2b7d2-65e9-469b-858e-8f505e7b8fcb)
+
+忽然不能Build 這邊檢查
+![image](https://github.com/LouisTsa/sam9x60/assets/30428133/d951dc82-16e2-4cb7-b6cd-bbe480891f39)
